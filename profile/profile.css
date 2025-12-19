@@ -1,0 +1,90 @@
+body{
+    background: beige;
+    margin: 0;
+}
+
+header{
+    background-color: rgb(111, 14, 14);
+    padding: 100px;
+    position: relative;
+    margin-bottom: 90px;
+}
+
+.profile{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 5px solid rgb(54, 8, 8);
+    position: absolute;
+    left: 50%;
+    bottom: -75px;
+    transform: translateX(-50%);
+    object-fit: cover;
+}
+
+h2{
+    text-align: center;
+    color: rgb(108, 23, 23);
+    line-height: 10px;
+}
+
+p{
+    text-align: center;
+    margin-bottom: 90px;
+}
+
+.information{
+    width: 70%;
+    height: 220px;
+    background-color: white;
+    padding: 20px;
+    margin-left: 170px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    margin-bottom: 90px;
+}
+
+.info{
+    text-align: left;
+    color: rgb(108, 23, 23);
+    margin-bottom: 20px;
+}
+
+.icon{
+    text-align: left;
+    font-size: large;
+}
+
+.comp{
+    margin-bottom: 50px;
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+button{
+    border-radius: 10px;
+    border: 0 solid;
+    color: white;
+    background-color: brown;font-size: large;
+    margin: 10px;
+}
+
+.settings{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn2{
+    color: white;
+    background-color: #706B68;
+}
+
+.btn3{
+    background-color: #C0B5B3;
+}
